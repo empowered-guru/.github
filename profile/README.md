@@ -12,12 +12,12 @@ We build **AI employees** — autonomous agents that run the operational work of
 
 We open‑source the *skeleton and the patterns* — the parts a competent team could rebuild anyway — and keep the *brain* closed. What you pay for isn't code you can fork; it's the orchestration, memory, multi‑agent coordination, and the day‑to‑day of running a fleet in production without it becoming a second job.
 
-Repos live here as they ship:
+## Repos
 
-- **starter** — bootstrap your first AI employee
-- **agent‑ops** — the operational patterns we run in production
-- **playbooks** — running agents in production, documented
-- **awesome‑ai‑employee** — the ecosystem, curated impartially
+- **[empowered-starter](https://github.com/empowered-guru/empowered-starter)** — bootstrap your first AI employee (Next.js + Supabase + Clerk + Stripe)
+- **[agent-ops](https://github.com/empowered-guru/agent-ops)** — operational patterns for running agents in production
+- **[playbooks](https://github.com/empowered-guru/playbooks)** — running agents in production, documented
+- **[awesome-ai-employee](https://github.com/empowered-guru/awesome-ai-employee)** — the ecosystem, curated impartially
 
 ## Talk to us
 
