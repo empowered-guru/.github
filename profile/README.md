@@ -18,6 +18,7 @@ We open‑source the *skeleton and the patterns* — the parts a competent team 
 - **[agent-ops](https://github.com/empowered-guru/agent-ops)** — operational patterns for running agents in production
 - **[playbooks](https://github.com/empowered-guru/playbooks)** — running agents in production, documented
 - **[awesome-ai-employee](https://github.com/empowered-guru/awesome-ai-employee)** — the ecosystem, curated impartially
+- **[harbor-method](https://github.com/empowered-guru/harbor-method)** — our agent scrum methodology: Agile rebuilt for AI agent fleets
 
 ## Talk to us
 
